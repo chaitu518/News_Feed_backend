@@ -20,10 +20,11 @@ public class NewsFeedController {
 
     @GetMapping("hello")
     public String hello() {
+
         return "Hello World!";
     }
     @GetMapping("news")
     public List<News> getNews() {
-        return getData.getData();
+        return getData.getDataByCompany();
     }
 }

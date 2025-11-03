@@ -26,6 +26,15 @@ dependencies {
     //lombok
     compileOnly 'org.projectlombok:lombok:1.18.30' // Use the latest stable version
     annotationProcessor 'org.projectlombok:lombok:1.18.30' // Use the latest stable version
+
+    //webclient
+    implementation 'org.springframework.boot:spring-boot-starter-webflux'
+
+    //RSS parsing
+    implementation 'com.rometools:rome:1.18.0'
+
+    //JSoup for HTML parsing
+    implementation 'org.jsoup:jsoup:1.16.2'
 }
 
 tasks.named('test') {
